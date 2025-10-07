@@ -2,7 +2,7 @@ import json
 import boto3
 
 sns_client = boto3.client("sns", region_name="us-east-2")  # match your topic
-SNS_TOPIC_ARN = "<YOUR_SNS_TOPIC_ARN>"
+SNS_TOPIC_ARN = "arn:aws:sns:us-east-2:115205052346:Demo2_591_sns_email"
 
 def lambda_handler(event, context):
     print("Received event:", json.dumps(event, indent=2))

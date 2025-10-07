@@ -15,6 +15,10 @@ Create the lambda function on the AWS Console as shown in the lecture.
 
 ### Paste the code into the Lambda editor
 Replace the `SNS_TOPIC_ARN` and `region_name` with your values if different.
+To find the SNS Topic ARN:
+1. Search the SNS in the search bar and select the **Simple Notification Service**
+1. Click on the **Topics** in the left navigation bar
+1. From the table copy the ARN of the topic
 
 ### Test the function
 Use this event to simulate motion.
